@@ -1,11 +1,17 @@
+import Image from "next/image";
+
 export default function Navbar() {
     return (
       <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/90 backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-emerald-500 text-lg font-bold text-white">
-              C
-            </div>
+            <Image
+              src="/logo.jpg"
+              alt="CALORAI logo"
+              width={40}
+              height={40}
+              className="rounded-2xl object-cover"
+            />
             <div>
               <h1 className="text-lg font-bold tracking-tight">CALORAI</h1>
               <p className="text-xs text-slate-500">AI Fitness & Nutrition</p>
