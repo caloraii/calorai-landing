@@ -68,7 +68,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-slate-100 pt-8 text-xs text-slate-400 sm:flex-row">
-          <p>© 2026 CALORAI. All rights reserved.</p>
+          <p>© 2026 CALORAI. All rights reserved..</p>
           <p>
             <a href="https://www.calorai.app" className="hover:text-orange-500 transition-colors">
               www.calorai.app
