@@ -165,8 +165,8 @@ export default function SupportPage() {
       {/* Nav */}
       <header className="border-b border-slate-200 px-6 py-4">
         <Link href="/" className="flex items-center gap-2 hover:opacity-80 transition-opacity">
-          <Image src="/logo.jpg" alt="CALORAI logo" width={32} height={32} className="rounded-xl object-cover" />
-          <span className="text-lg font-bold tracking-tight text-slate-900">CALORAI</span>
+          <Image src="/v2-assets/icon.webp" alt="" width={34} height={34} />
+          <span className="text-[22px] font-extrabold tracking-[-0.07em] text-[#193f2a]">Calor AI</span>
         </Link>
       </header>
 

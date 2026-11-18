@@ -23,11 +23,6 @@ export const metadata: Metadata = {
   description:
     "Track calories, meals, workouts, water, and daily goals with CALORAI — your AI-powered nutrition coach.",
   metadataBase: new URL("https://www.calorai.app"),
-  icons: {
-    icon: "/logo.png",
-    apple: "/logo.png",
-    shortcut: "/logo.png",
-  },
   openGraph: {
     title: "CALORAI - AI Fitness & Nutrition App",
     description:
